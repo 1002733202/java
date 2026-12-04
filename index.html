@@ -3,100 +3,296 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>赵建成 · AI智能应用开发工程师 · 在线简历</title>
-<meta name="description" content="赵建成 — 3年开发经验，AI智能应用开发工程师。在线简历预览与 PDF 下载。">
+<title>赵建成 - Java 开发 / AI 应用开发</title>
 <style>
   :root{
-    --bg:#0f1117;
-    --panel:#171a23;
-    --border:#262b38;
-    --text:#e8ebf2;
-    --muted:#98a2b8;
-    --accent:#4f8cff;
+    --ink:#1f2329;
+    --ink-2:#3d4653;
+    --muted:#6b7480;
+    --line:#e3e7ec;
+    --accent:#1a4f8b;
+    --accent-soft:#eef4fb;
+    --bg:#f2f4f7;
   }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html,body{height:100%}
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
   body{
-    background:radial-gradient(1200px 600px at 20% -10%, #1b2333 0%, var(--bg) 55%) fixed;
-    color:var(--text);
-    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
-    display:flex;flex-direction:column;
-    -webkit-font-smoothing:antialiased;
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+    background:var(--bg);
+    color:var(--ink);
+    font-size:14px;
+    line-height:1.75;
+    padding:32px 16px 72px;
   }
-  header{
-    display:flex;align-items:center;gap:16px;flex-wrap:wrap;
-    padding:14px 22px;
-    background:rgba(23,26,35,.82);
-    backdrop-filter:blur(12px);
-    border-bottom:1px solid var(--border);
-    position:sticky;top:0;z-index:10;
+  .page{
+    max-width:860px;
+    margin:0 auto;
+    background:#fff;
+    padding:44px 52px 52px;
+    border-radius:6px;
+    box-shadow:0 2px 18px rgba(24,39,62,.08);
   }
-  .id{display:flex;align-items:baseline;gap:10px}
-  .name{font-size:17px;font-weight:600;letter-spacing:.4px}
-  .role{font-size:12.5px;color:var(--muted)}
-  .spacer{flex:1}
-  .btn{
-    display:inline-flex;align-items:center;gap:6px;
-    padding:8px 16px;border-radius:8px;
-    font-size:13px;font-weight:500;text-decoration:none;
-    border:1px solid var(--border);color:var(--text);
-    background:var(--panel);transition:.18s ease;white-space:nowrap;
+
+  /* ---------- header ---------- */
+  header{border-bottom:2px solid var(--accent);padding-bottom:18px;margin-bottom:26px;}
+  .name-row{display:flex;align-items:baseline;flex-wrap:wrap;gap:12px;}
+  h1{font-size:30px;letter-spacing:2px;font-weight:700;color:var(--ink);line-height:1.2;}
+  .title{font-size:15px;color:var(--accent);font-weight:600;letter-spacing:.5px;}
+  .meta{margin-top:10px;color:var(--ink-2);font-size:13px;}
+  .meta span{white-space:nowrap;}
+  .meta .sep{margin:0 8px;color:#c9d0d8;}
+  .contact{margin-top:6px;color:var(--ink-2);font-size:13px;display:flex;flex-wrap:wrap;gap:6px 28px;}
+  .contact b{font-weight:600;color:var(--ink);}
+
+  /* ---------- section ---------- */
+  section{margin-bottom:24px;}
+  h2{
+    font-size:16px;font-weight:700;color:var(--accent);
+    letter-spacing:1px;margin-bottom:12px;padding-bottom:6px;
+    border-bottom:1px solid var(--line);
+    display:flex;align-items:center;gap:8px;
   }
-  .btn:hover{border-color:#3a4256}
-  .btn-primary{background:var(--accent);border-color:var(--accent);color:#fff}
-  .btn-primary:hover{background:#3d7bf5;border-color:#3d7bf5}
-  main{flex:1;display:flex;flex-direction:column;min-height:0;padding:18px 22px 22px}
-  .frame-wrap{
-    flex:1;min-height:0;
-    background:var(--panel);
-    border:1px solid var(--border);
-    border-radius:12px;
-    overflow:hidden;
-    box-shadow:0 18px 50px rgba(0,0,0,.45);
+  h2::before{content:"";width:4px;height:15px;background:var(--accent);border-radius:1px;display:inline-block;}
+
+  /* ---------- lists ---------- */
+  ul{list-style:none;}
+  li{
+    position:relative;padding-left:15px;margin-bottom:7px;
+    color:var(--ink-2);text-align:justify;
   }
-  object,iframe{width:100%;height:100%;border:0;display:block}
-  .fallback{padding:40px;text-align:center;color:var(--muted);font-size:14px;line-height:1.9}
-  .fallback a{color:var(--accent)}
-  footer{
-    padding:10px 22px;font-size:12px;color:var(--muted);
-    border-top:1px solid var(--border);background:rgba(23,26,35,.6);
-    display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;
+  li::before{
+    content:"";position:absolute;left:2px;top:.72em;
+    width:5px;height:5px;border-radius:50%;background:#9fb3c9;
   }
+  li strong{color:var(--ink);font-weight:600;}
+  .skills li{margin-bottom:8px;}
+
+  /* ---------- education ---------- */
+  .edu{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;align-items:baseline;}
+  .edu .left{font-weight:600;color:var(--ink);font-size:14.5px;}
+  .edu .left em{font-style:normal;color:var(--ink-2);font-weight:400;margin-left:2px;}
+  .date{color:var(--muted);font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums;}
+
+  /* ---------- work ---------- */
+  .job-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 16px;align-items:baseline;margin-bottom:2px;}
+  .job-head .company{font-weight:700;font-size:14.5px;color:var(--ink);}
+  .job-role{color:var(--accent);font-size:13px;font-weight:600;margin-bottom:8px;}
+
+  /* ---------- projects ---------- */
+  .project{padding-top:16px;margin-top:16px;border-top:1px dashed var(--line);}
+  .project:first-of-type{border-top:none;padding-top:0;margin-top:0;}
+  .proj-head{display:flex;justify-content:space-between;flex-wrap:wrap;gap:4px 12px;align-items:baseline;margin-bottom:6px;}
+  .proj-name{font-size:15px;font-weight:700;color:var(--ink);}
+  .tag{
+    font-size:11.5px;font-weight:600;color:var(--accent);
+    background:var(--accent-soft);border-radius:3px;padding:1px 8px;white-space:nowrap;
+  }
+  .proj-intro,.stack{font-size:13px;color:var(--ink-2);text-align:justify;margin-bottom:5px;}
+  .proj-intro b,.stack b{color:var(--ink);font-weight:600;}
+  .stack{color:var(--muted);}
+  .sub-title{font-size:13px;font-weight:600;color:var(--ink);margin:8px 0 6px;}
+
+  /* ---------- floating actions ---------- */
+  .fab{
+    position:fixed;right:26px;bottom:26px;z-index:10;
+    display:flex;gap:10px;align-items:center;
+  }
+  .print-btn,.pdf-btn{
+    border-radius:24px;padding:11px 20px;font-size:13px;
+    font-family:inherit;cursor:pointer;text-decoration:none;
+    transition:transform .15s,box-shadow .15s;
+    white-space:nowrap;
+  }
+  .print-btn{
+    background:var(--accent);color:#fff;border:none;
+    box-shadow:0 6px 18px rgba(26,79,139,.32);
+  }
+  .print-btn:hover{transform:translateY(-1px);box-shadow:0 8px 22px rgba(26,79,139,.4);}
+  .pdf-btn{
+    background:#fff;color:var(--accent);border:1px solid #b9cde4;
+    box-shadow:0 4px 14px rgba(26,79,139,.14);
+  }
+  .pdf-btn:hover{transform:translateY(-1px);border-color:var(--accent);box-shadow:0 8px 20px rgba(26,79,139,.22);}
+
+  /* ---------- responsive ---------- */
   @media (max-width:640px){
-    header{padding:12px 14px}
-    .role{display:none}
-    main{padding:12px}
-    .btn{padding:7px 12px;font-size:12px}
+    body{padding:0 0 64px;}
+    .page{padding:26px 20px 32px;border-radius:0;box-shadow:none;}
+    h1{font-size:24px;}
+    .name-row{gap:8px;}
+    .contact{flex-direction:column;gap:2px;}
+    .meta .sep{display:none;}
+    .meta span{display:block;}
+    .project{padding-top:14px;margin-top:14px;}
+    .fab{right:16px;bottom:16px;gap:8px;}
+    .print-btn,.pdf-btn{padding:9px 14px;font-size:12px;}
+  }
+  @media print{
+    @page{size:A4;margin:12mm 13mm;}
+    body{background:#fff;padding:0;font-size:10.5pt;line-height:1.6;}
+    .page{box-shadow:none;border-radius:0;max-width:none;padding:0;}
+    .fab{display:none;}
+    section{margin-bottom:14px;}
+    .project{page-break-inside:avoid;break-inside:avoid;}
+    li{page-break-inside:avoid;}
+    h2{page-break-after:avoid;}
+    a{color:inherit;text-decoration:none;}
   }
 </style>
 </head>
 <body>
+<main class="page">
+
   <header>
-    <div class="id">
-      <span class="name">赵建成</span>
-      <span class="role">3年开发经验 · AI智能应用开发工程师</span>
+    <div class="name-row">
+      <h1>赵建成</h1>
+      <div class="title">Java 开发 / AI 应用开发</div>
     </div>
-    <div class="spacer"></div>
-    <a class="btn" href="resume.pdf" target="_blank" rel="noopener">新标签打开</a>
-    <a class="btn btn-primary" href="resume.pdf" download="赵建成-AI智能应用开发工程师-简历.pdf">下载 PDF</a>
+    <div class="meta">
+      <span>男</span><span class="sep">|</span>
+      <span>25 岁</span><span class="sep">|</span>
+      <span>吉林农业大学 · 计算机科学与技术（本科）</span><span class="sep">|</span>
+      <span>3 年经验</span><span class="sep">|</span>
+      <span>随时到岗</span><span class="sep">|</span>
+      <span>吉林长春</span>
+    </div>
+    <div class="contact">
+      <span>电话/微信：<b>13664488370</b></span>
+      <span>邮箱：<b>13664488370@163.com</b></span>
+      <span>求职意向：<b>Java 开发 / AI 开发</b></span>
+    </div>
   </header>
 
-  <main>
-    <div class="frame-wrap">
-      <object data="resume.pdf#view=FitH" type="application/pdf" aria-label="简历预览">
-        <iframe src="resume.pdf#view=FitH" title="简历预览"></iframe>
-        <div class="fallback">
-          当前浏览器无法内嵌显示 PDF。<br>
-          <a href="resume.pdf" target="_blank" rel="noopener">点击此处在线查看</a> 或
-          <a href="resume.pdf" download>下载 PDF</a>。
-        </div>
-      </object>
+  <section>
+    <h2>教育背景</h2>
+    <div class="edu">
+      <div class="left">吉林农业大学 <em>· 计算机科学与技术（本科）</em></div>
+      <div class="date">2020.09 - 2024.07</div>
     </div>
-  </main>
+  </section>
 
-  <footer>
-    <span>在线简历 · 持续更新</span>
-    <span>建议使用 Chrome / Edge 浏览器获得最佳预览效果</span>
-  </footer>
+  <section>
+    <h2>技术专长</h2>
+    <ul class="skills">
+      <li><strong>大模型应用</strong>｜LangChain / LangGraph 多智能体编排、MCP 与 Tool Calling 工具集成、RAG 知识库与 Prompt 工程；完成 OpenAI、DeepSeek、通义千问等模型接入，支持流式输出与多轮上下文管理。</li>
+      <li><strong>RAG 与向量检索</strong>｜Milvus 向量存储、元数据过滤与混合检索；负责 Embedding 选型、PyMuPDF / MinerU 文档解析、父子块分块，以及稠密 + 稀疏召回与 BGE 重排序调优。</li>
+      <li><strong>Python 与后端</strong>｜熟练 Python（面向对象、装饰器、生成器、asyncio）；FastAPI + Pydantic 构建服务，掌握依赖注入、SSE 流式响应、限流重试与接口性能优化。</li>
+      <li><strong>Java 与微服务</strong>｜Java 基础与集合、多线程；Spring、SpringBoot、SpringCloud、MyBatis-Plus；Nacos、OpenFeign、Spring Cloud Gateway，具备服务注册发现、配置管理与网关路由经验。</li>
+      <li><strong>数据与中间件</strong>｜PostgreSQL / MySQL 索引设计与 SQL 调优；Redis 缓存与热点治理、RabbitMQ 消息积压处理、Canal 数据同步、Elasticsearch 检索。</li>
+      <li><strong>协议与研发效能</strong>｜熟悉 A2A 协议的 Agent Card 能力发布、任务委托与状态回传；熟练使用 Claude Code、Codex、Trae 等 AI 编程工具辅助需求分析、编码与调试。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>工作经历</h2>
+    <div class="job-head">
+      <div class="company">长春必捷必信息技术有限公司</div>
+      <div class="date">2023.08 - 2026.11</div>
+    </div>
+    <div class="job-role">Java 开发 / AI 应用开发</div>
+    <ul>
+      <li>负责公司 AI 智能应用体系建设：落地私有化 RAG 知识库与多智能体中台，打通多格式文档解析、混合检索、多智能体编排与 Function Calling 工具调用，支撑多个行业的业务场景。</li>
+      <li>负责 RAG 知识库从 0 到 1：设计文档 ETL 管道（多格式加载 → 父子块拆分 → 向量化 → Milvus 存储）与「稠密 + 稀疏 + 重排」混合检索，结合 Redis 缓存与元数据过滤，兼顾问答准确率与响应速度。</li>
+      <li>参与 Java 业务系统开发：基于 SpringBoot / SpringCloud 完成健康档案、服务工单、在线问诊与设备监测等模块，配合 Nacos、OpenFeign 与 RabbitMQ 做服务治理和异步解耦。</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>重点项目经历</h2>
+
+    <div class="project">
+      <div class="proj-head">
+        <div class="proj-name">品聚家电交易智能运营平台</div>
+        <div class="tag">AI 开发</div>
+      </div>
+      <p class="proj-intro"><b>项目简介：</b>为一家中小家电零售商交付自营商城的商品与交易模块，并配套文案生成与运营问数两类 AI 工具；客户此前商品参数与详情文案靠运营手工整理、取数需排队等开发排期，系统独立部署在客户服务器。团队 5 人，我负责商品 / 订单接口、库存一致性与 AI 能力落地。</p>
+      <p class="stack"><b>技术栈：</b>Python / FastAPI / LangChain / LangGraph / A2A / Pydantic / Milvus / BGE-M3 / MySQL / Redis / RabbitMQ / Canal / SSE / Docker</p>
+      <div class="sub-title">工作内容与成果：</div>
+      <ul>
+        <li><b>交易链路</b>｜承载商品详情、购物车与下单接口，商品按 SPU / SKU 建模，规格、库存与价格随详情页一次返回；下单前校验上架状态、限购与价格快照，库存走 Redis 原子预扣、扣减失败即回滚，超时未支付由延迟队列关单并释放库存；订单落库与通知经 RabbitMQ 异步处理，消费端按业务单号幂等去重、失败重试，再以定时对账修复缓存与数据库差异，避免超卖与少卖。</li>
+        <li><b>商品知识库 RAG</b>｜说明书、售后条款与文案规范按类型分集合管理，版式解析后保留标题层级与表格内容，按型号与章节切块并打品类、生效日期元数据；型号走精确匹配、长文本走向量，两路结果融合后重排取 Top-K，相似度低于阈值直接拒答而不硬凑答案；高频型号问答走缓存，新增资料按增量入库，不必全量重建。</li>
+        <li><b>文案生成与运营问数</b>｜文案按型号封闭输入、结构化输出标题 / 卖点 / 详情三段，卖点只取知识库中该型号的真实参数，生成后人工审核再发布，改动留版本便于回溯；问数把自然语言转成结构化查询参数，SQL 由服务端模板拼装、只读账号执行并限制返回行数，数字全部由 SQL 计算，模型只负责选指标与解读结论。</li>
+        <li><b>编排与协同</b>｜用 LangGraph 把意图识别、任务分派与结果校验编排为状态机，失败重试、缺参回问、超时降级各有独立分支，避免单步异常拖垮整条链路；基于 A2A 把知识库、文案生成、问数封装为独立智能体，Agent Card 声明能力与入参，只开放只读与生成类接口，调用留日志便于排查与追溯。</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <div class="proj-name">康枢医共体运营平台</div>
+        <div class="tag">AI 开发</div>
+      </div>
+      <p class="proj-intro"><b>项目简介：</b>面向县域医共体医院的运营管理场景，整合制度文档、运营指标与科室业务数据，提供制度问答、指标解读与报表生成；内网私有化部署，替代人工查制度与手工汇总报表。</p>
+      <p class="stack"><b>技术栈：</b>Python / FastAPI / LangChain / LangGraph / Milvus / BGE-M3 / BGE-Reranker / PostgreSQL / Redis / Pydantic / SSE / Docker</p>
+      <div class="sub-title">工作内容与成果：</div>
+      <ul>
+        <li><b>知识库与检索</b>｜用 PyMuPDF / MinerU 解析制度文件、诊疗规范与报表模板，按父子块入库并保留章节层级与原文定位；稠密 + BM25 混合召回后经 BGE 重排，靠院区、科室元数据过滤，避免跨院区信息串用。</li>
+        <li><b>问答与权限</b>｜FastAPI + LangChain 提供 SSE 流式问答，答案附原文出处，支持多轮追问与上下文压缩；按角色与院区做权限隔离，敏感字段脱敏后入库，Redis 缓存高频问题并配限流降级。</li>
+        <li><b>指标与报表</b>｜用 Function Calling 封装指标查询与报表生成工具，自然语言需求转结构化查询；LangGraph 编排「检索 → 取数 → 生成 → 校验」，失败节点可重试、缺参可追问。</li>
+        <li><b>体验兜底</b>｜答案附原文引用高亮与关联问题推荐，管理人员不必翻原文核对；编排层统一超时与降级，避免长链路拖垮响应。</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <div class="proj-name">吉助医 · 医养结合服务平台</div>
+        <div class="tag">Java 开发</div>
+      </div>
+      <p class="proj-intro"><b>项目简介：</b>面向居家养老协会的医养结合平台，涵盖健康档案、家庭医生问诊、居家照护与设备监测；我负责老人档案、服务工单、在线问诊与设备监测等模块的后端设计与开发。</p>
+      <p class="stack"><b>技术栈：</b>Java / SpringBoot / SpringCloud Alibaba（Nacos / Gateway / OpenFeign）/ MyBatis-Plus / MySQL / Redis / RabbitMQ / Canal / IoT / WebSocket / Docker</p>
+      <div class="sub-title">工作内容与成果：</div>
+      <ul>
+        <li><b>健康档案与权限</b>｜电子健康档案按老人建档，体检报告、病史、用药与随访结构化存 MySQL 并按老人、时间建索引；家属、护理员、医生三端按所属机构与签约关系过滤数据范围，敏感字段在接口层脱敏，档案摘要与字典走 Redis 缓存。</li>
+        <li><b>服务工单与履约</b>｜助餐、助浴、日间照料、上门陪护统一建模为服务包，下单校验服务区域、档案与账户余额后本地事务提交；上门服务用「状态字段 + 流转记录表」控制合法跳转，超时未接单由定时任务回收重派。</li>
+        <li><b>在线问诊与消息</b>｜图文问诊按家庭医生签约关系排队分配，消息经 RabbitMQ 异步推送并支持离线提醒，会话与未读数存 Redis；涉及急症或超出服务范围时提示线下就医，不输出诊断结论。</li>
+        <li><b>设备监测与预警</b>｜经阿里云 IoT 接入手环与健康检测设备，血压、血氧、心率走 MQTT 上报后写入监测表，Canal 同步查询库并对补传消息幂等去重；按阈值规则扫描异常生成预警工单，紧急求助走高优先级通道、超时未认领自动升级。</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <div class="proj-name">励学招生咨询助手</div>
+        <div class="tag">AI 开发</div>
+      </div>
+      <p class="proj-intro"><b>项目简介：</b>为一家本地职业培训机构交付招生咨询助手；客户课程简章、报价与开班信息分散且调整频繁，顾问报价口径不一、学员跟进断层，系统只做咨询辅助，不做报名支付与录取承诺。团队 3 人，我负责资料结构化建库、咨询对话链路与线索沉淀。</p>
+      <p class="stack"><b>技术栈：</b>Python / FastAPI / LangChain / PostgreSQL / Milvus / BGE-M3 / BGE-Reranker / Redis / Pydantic / MCP / Docker</p>
+      <div class="sub-title">工作内容与成果：</div>
+      <ul>
+        <li><b>软硬信息分离建库</b>｜价格、开班周期与优惠规则拆成结构化字段入 PostgreSQL 并带生效日期与版本；课程介绍等软信息切块入 Milvus，报价类问题直接查字段，不从向量片段拼凑。</li>
+        <li><b>多版本与检索</b>｜同一课程保留多版本、只取当前有效，旧版留库支撑历史追问；检索先按课程方向、班型与校区过滤，再走双路召回与重排，报价与班型配置错误显著减少。</li>
+        <li><b>咨询对话与线索沉淀</b>｜SSE 流式输出；用 Pydantic 定义线索 Schema，每轮增量抽取学员基础、目标班型、期望开班时间等槽位入 Redis，缺关键字段追问不猜。</li>
+        <li><b>工具与外部集成</b>｜Function Calling 封装课程、班期与跟进摘要工具，直读 PostgreSQL 不走向量库；接入高德地图 MCP 补足校区地址与通勤咨询，线索按顾问归属写入跟进表。</li>
+      </ul>
+    </div>
+
+    <div class="project">
+      <div class="proj-head">
+        <div class="proj-name">自来宠 · 宠物领养平台</div>
+        <div class="tag">Java 开发</div>
+      </div>
+      <p class="proj-intro"><b>项目简介：</b>面向爱宠人士的宠物送养与领养信息平台，分为用户小程序端与管理后台；用户可发布送养 / 寻宠信息、查看待领养宠物，管理人员负责内容审核与领养后打卡跟踪。</p>
+      <p class="stack"><b>技术栈：</b>Java / SpringBoot / SpringCloud / Nacos / MyBatis-Plus / MySQL / Redis / RabbitMQ / Elasticsearch / 高德地图 Web 服务</p>
+      <div class="sub-title">工作内容与成果：</div>
+      <ul>
+        <li><b>登录认证与定位</b>｜小程序端微信授权登录，网关统一校验 token，管理端账号密码认证后按角色进入对应菜单；接入高德地图 Web 服务，按经纬度反查城市与位置信息，用于领养信息的地域展示与筛选。</li>
+        <li><b>领养与送养流程</b>｜领养信息支持多条件筛选，详情页汇总照片、视频与发布人信息，形成从浏览、沟通到申请的完整链路；领养后按约定日期打卡上传照片，进度、审批与打卡记录全程可查。</li>
+        <li><b>消息与通知</b>｜基于 RabbitMQ 承接站内消息与客户端推送，异步削峰、业务解耦，避免同步调用阻塞主流程；浏览量等统计实时更新。</li>
+        <li><b>检索性能</b>｜用 Elasticsearch 对领养文章建立索引，支持多条件组合检索，替换数据库模糊查询，保证列表与搜索的响应速度。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>自我评价</h2>
+    <ul>
+      <li>具备扎实的 Java 后端功底与 AI 应用开发经验，完整参与过 RAG 知识库、多智能体编排与业务系统的交付；涉及库存、报价、工单等关键场景习惯用幂等、对账、降级兜底，保证结果可校验、可回溯；关注检索准确率、生成质量与 Token 成本，习惯用数据定位问题，能在交付压力下推进方案落地。</li>
+    </ul>
+  </section>
+
+</main>
+
+<div class="fab">
+  <a class="pdf-btn" href="resume.pdf" target="_blank" rel="noopener">PDF 原文件</a>
+  <button class="print-btn" onclick="window.print()">打印 / 导出 PDF</button>
+</div>
 </body>
 </html>
