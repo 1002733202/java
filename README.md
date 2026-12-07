@@ -4,9 +4,10 @@
 
 ## 在线预览
 
-**https://1002733202.github.io/resume/**
+**https://1002733202.github.io/java/**
 
 - 网页预览：[index.html](./index.html)
+- HTML 版简历：[cv/index.html](./cv/index.html)
 - PDF 直链：[resume.pdf](./resume.pdf)
 
 ## 本地预览
